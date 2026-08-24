@@ -2,7 +2,7 @@
 
 A beautiful, responsive, and real-time weather application built with React, Vite, and Material UI. This app fetches accurate weather data from the OpenWeather API based on user search.
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Click%20Here-success?style=for-the-badge&logo=vercel)](#) <!-- Add your live demo link in place of # -->
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Click%20Here-success?style=for-the-badge&logo=vercel)](https://skyline-weather-apps.vercel.app/)
 
 ## 🚀 Features
 
