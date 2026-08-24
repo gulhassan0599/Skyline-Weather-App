@@ -1,0 +1,17 @@
+.search-box {
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  display: flex;
+  justify-content: center;
+  justify-items: baseline;
+}
+
+.search-field {
+  width: 20rem;
+  background-color: #ffffff5e;
+  border-radius: 5px;
+}
+
+.search-btn {
+  border-radius: 5rem !important;
+}
